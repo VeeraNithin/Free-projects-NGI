@@ -31,11 +31,7 @@
       --sidebar-width: 336px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     html, body {
       height: 100%;
@@ -66,7 +62,6 @@
       box-shadow: var(--shadow);
     }
 
-    /* Sidebar */
     .sidebar {
       width: var(--sidebar-width);
       flex-shrink: 0;
@@ -81,28 +76,15 @@
     }
 
     .sidebar::-webkit-scrollbar,
-    .chat-messages::-webkit-scrollbar {
-      width: 6px;
-    }
-
+    .chat-messages::-webkit-scrollbar { width: 6px; }
     .sidebar::-webkit-scrollbar-thumb,
     .chat-messages::-webkit-scrollbar-thumb {
       background: rgba(255, 255, 255, 0.16);
       border-radius: 999px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand-left { display: flex; align-items: center; gap: 12px; }
 
     .logo-badge {
       width: 44px;
@@ -124,11 +106,7 @@
       -webkit-text-fill-color: transparent;
     }
 
-    .brand-subtitle {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      margin-top: 2px;
-    }
+    .brand-subtitle { font-size: 0.78rem; color: var(--text-secondary); margin-top: 2px; }
 
     .close-sidebar-btn {
       display: none;
@@ -162,23 +140,8 @@
       font-weight: 700;
     }
 
-    .field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .field-label {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-
-    .input-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
+    .field-group { display: flex; flex-direction: column; gap: 6px; }
+    .field-label { font-size: 0.8rem; color: var(--text-secondary); font-weight: 600; }
 
     .text-input,
     .select-input {
@@ -193,45 +156,20 @@
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .input-wrap .text-input {
-      padding-right: 40px;
-    }
-
     .text-input:focus,
     .select-input:focus {
       border-color: var(--accent-1);
       box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.18);
     }
 
-    .select-input option {
-      background: #0f172a;
-      color: #f8fafc;
-    }
+    .select-input option { background: #0f172a; color: #f8fafc; }
 
-    .toggle-key-btn {
-      position: absolute;
-      right: 8px;
-      background: transparent;
-      border: none;
-      color: var(--text-secondary);
-      cursor: pointer;
-      padding: 4px;
-      border-radius: 6px;
-      display: grid;
-      place-items: center;
-      transition: color 0.2s ease;
-    }
-
-    .toggle-key-btn:hover {
-      color: var(--text-primary);
-    }
-
-    .security-note {
-      font-size: 0.74rem;
+    .server-badge {
+      font-size: 0.75rem;
       line-height: 1.45;
-      color: #fde68a;
-      background: rgba(245, 158, 11, 0.11);
-      border: 1px solid rgba(245, 158, 11, 0.28);
+      color: #99f6e4;
+      background: rgba(45, 212, 191, 0.1);
+      border: 1px solid rgba(45, 212, 191, 0.28);
       border-radius: 10px;
       padding: 9px 10px;
     }
@@ -252,26 +190,13 @@
       width: 9px;
       height: 9px;
       border-radius: 50%;
-      background: var(--warning);
-      box-shadow: 0 0 10px var(--warning);
+      background: var(--accent-1);
+      box-shadow: 0 0 10px var(--accent-1);
       flex-shrink: 0;
     }
 
-    .status-pill.ready .status-dot {
-      background: var(--accent-1);
-      box-shadow: 0 0 10px var(--accent-1);
-    }
-
-    .status-pill.connected .status-dot {
-      background: var(--success);
-      box-shadow: 0 0 10px var(--success);
-    }
-
-    .status-pill.error .status-dot {
-      background: var(--danger);
-      box-shadow: 0 0 10px var(--danger);
-    }
-
+    .status-pill.connected .status-dot { background: var(--success); box-shadow: 0 0 10px var(--success); }
+    .status-pill.error .status-dot { background: var(--danger); box-shadow: 0 0 10px var(--danger); }
     .status-pill.loading .status-dot {
       background: var(--accent-2);
       box-shadow: 0 0 10px var(--accent-2);
@@ -283,13 +208,7 @@
       50% { transform: scale(1.35); opacity: 0.55; }
     }
 
-    .feature-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
+    .feature-list { list-style: none; display: flex; flex-direction: column; gap: 7px; }
     .feature-list li {
       font-size: 0.8rem;
       color: var(--text-secondary);
@@ -298,14 +217,8 @@
       gap: 8px;
       line-height: 1.38;
     }
+    .feature-bullet { color: var(--accent-1); font-weight: 700; flex-shrink: 0; }
 
-    .feature-bullet {
-      color: var(--accent-1);
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    /* Main Chat Area */
     .main-area {
       flex: 1;
       min-width: 0;
@@ -326,12 +239,7 @@
       background: rgba(255, 255, 255, 0.03);
     }
 
-    .header-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
+    .header-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
 
     .menu-btn {
       display: none;
@@ -347,30 +255,10 @@
       flex-shrink: 0;
     }
 
-    .header-title-wrap {
-      min-width: 0;
-    }
-
-    .header-title {
-      font-size: 1.02rem;
-      font-weight: 700;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .header-meta {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      margin-top: 2px;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .header-title-wrap { min-width: 0; }
+    .header-title { font-size: 1.02rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .header-meta { font-size: 0.78rem; color: var(--text-secondary); margin-top: 2px; }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
     .action-btn {
       display: inline-flex;
@@ -388,25 +276,10 @@
       white-space: nowrap;
     }
 
-    .action-btn:hover {
-      background: rgba(255, 255, 255, 0.13);
-      border-color: var(--glass-border-hover);
-      transform: translateY(-1px);
-    }
+    .action-btn:hover { background: rgba(255, 255, 255, 0.13); border-color: var(--glass-border-hover); transform: translateY(-1px); }
+    .action-btn.speaking { background: rgba(45, 212, 191, 0.18); border-color: rgba(45, 212, 191, 0.55); color: #99f6e4; }
+    .action-btn.danger:hover { background: rgba(251, 113, 133, 0.16); border-color: rgba(251, 113, 133, 0.5); color: #fecdd3; }
 
-    .action-btn.speaking {
-      background: rgba(45, 212, 191, 0.18);
-      border-color: rgba(45, 212, 191, 0.55);
-      color: #99f6e4;
-    }
-
-    .action-btn.danger:hover {
-      background: rgba(251, 113, 133, 0.16);
-      border-color: rgba(251, 113, 133, 0.5);
-      color: #fecdd3;
-    }
-
-    /* Quick Prompts */
     .quick-prompts-bar {
       padding: 11px 20px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.07);
@@ -416,14 +289,8 @@
       background: rgba(7, 17, 25, 0.25);
     }
 
-    .quick-prompts-bar::-webkit-scrollbar {
-      height: 4px;
-    }
-
-    .quick-prompts-bar::-webkit-scrollbar-thumb {
-      background: rgba(255, 255, 255, 0.14);
-      border-radius: 999px;
-    }
+    .quick-prompts-bar::-webkit-scrollbar { height: 4px; }
+    .quick-prompts-bar::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.14); border-radius: 999px; }
 
     .prompt-chip {
       flex-shrink: 0;
@@ -438,13 +305,8 @@
       transition: all 0.2s ease;
     }
 
-    .prompt-chip:hover {
-      background: rgba(45, 212, 191, 0.22);
-      border-color: rgba(94, 234, 212, 0.65);
-      transform: translateY(-1px);
-    }
+    .prompt-chip:hover { background: rgba(45, 212, 191, 0.22); border-color: rgba(94, 234, 212, 0.65); transform: translateY(-1px); }
 
-    /* Error Banner */
     .error-banner {
       display: none;
       margin: 12px 20px 0;
@@ -461,21 +323,9 @@
       animation: fadeSlideIn 0.22s ease;
     }
 
-    .error-banner.visible {
-      display: flex;
-    }
+    .error-banner.visible { display: flex; }
+    .error-close { background: transparent; border: none; color: #fecdd3; cursor: pointer; font-size: 1.1rem; line-height: 1; padding: 2px 6px; }
 
-    .error-close {
-      background: transparent;
-      border: none;
-      color: #fecdd3;
-      cursor: pointer;
-      font-size: 1.1rem;
-      line-height: 1;
-      padding: 2px 6px;
-    }
-
-    /* Messages */
     .chat-messages {
       flex: 1;
       overflow-y: auto;
@@ -509,27 +359,10 @@
       font-size: 1.65rem;
     }
 
-    .welcome-card h2 {
-      font-size: 1.38rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
+    .welcome-card h2 { font-size: 1.38rem; font-weight: 800; margin-bottom: 8px; }
+    .welcome-card p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6; max-width: 590px; margin: 0 auto 18px; }
 
-    .welcome-card p {
-      color: var(--text-secondary);
-      font-size: 0.92rem;
-      line-height: 1.6;
-      max-width: 590px;
-      margin: 0 auto 18px;
-    }
-
-    .welcome-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      text-align: left;
-    }
-
+    .welcome-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; text-align: left; }
     .welcome-item {
       padding: 12px 13px;
       border-radius: 12px;
@@ -539,13 +372,7 @@
       color: var(--text-secondary);
       line-height: 1.4;
     }
-
-    .welcome-item strong {
-      display: block;
-      color: var(--text-primary);
-      margin-bottom: 3px;
-      font-size: 0.84rem;
-    }
+    .welcome-item strong { display: block; color: var(--text-primary); margin-bottom: 3px; font-size: 0.84rem; }
 
     .review-note {
       margin-top: 14px;
@@ -557,18 +384,8 @@
       padding: 9px 12px;
     }
 
-    .message-row {
-      display: flex;
-      gap: 12px;
-      max-width: 880px;
-      width: 100%;
-      margin: 0 auto;
-      animation: fadeSlideIn 0.26s ease;
-    }
-
-    .message-row.user {
-      flex-direction: row-reverse;
-    }
+    .message-row { display: flex; gap: 12px; max-width: 880px; width: 100%; margin: 0 auto; animation: fadeSlideIn 0.26s ease; }
+    .message-row.user { flex-direction: row-reverse; }
 
     @keyframes fadeSlideIn {
       from { opacity: 0; transform: translateY(10px); }
@@ -587,27 +404,11 @@
       margin-top: 2px;
     }
 
-    .message-row.ai .avatar {
-      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
-      color: #08131d;
-    }
+    .message-row.ai .avatar { background: linear-gradient(135deg, var(--accent-1), var(--accent-2)); color: #08131d; }
+    .message-row.user .avatar { background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.2); color: var(--text-primary); }
 
-    .message-row.user .avatar {
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: var(--text-primary);
-    }
-
-    .bubble-wrap {
-      display: flex;
-      flex-direction: column;
-      max-width: min(80%, 710px);
-      gap: 5px;
-    }
-
-    .message-row.user .bubble-wrap {
-      align-items: flex-end;
-    }
+    .bubble-wrap { display: flex; flex-direction: column; max-width: min(80%, 710px); gap: 5px; }
+    .message-row.user .bubble-wrap { align-items: flex-end; }
 
     .bubble {
       padding: 13px 16px;
@@ -618,19 +419,8 @@
       overflow-wrap: anywhere;
     }
 
-    .message-row.user .bubble {
-      background: var(--user-bubble);
-      color: #ffffff;
-      border-bottom-right-radius: 6px;
-      box-shadow: 0 8px 24px rgba(15, 118, 110, 0.28);
-    }
-
-    .message-row.ai .bubble {
-      background: var(--ai-bubble);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      color: var(--text-primary);
-      border-bottom-left-radius: 6px;
-    }
+    .message-row.user .bubble { background: var(--user-bubble); color: #ffffff; border-bottom-right-radius: 6px; box-shadow: 0 8px 24px rgba(15, 118, 110, 0.28); }
+    .message-row.ai .bubble { background: var(--ai-bubble); border: 1px solid rgba(255, 255, 255, 0.11); color: var(--text-primary); border-bottom-left-radius: 6px; }
 
     .bubble img.msg-image {
       display: block;
@@ -642,76 +432,19 @@
       object-fit: cover;
     }
 
-    .bubble p {
-      margin-bottom: 8px;
-    }
+    .bubble p { margin-bottom: 8px; }
+    .bubble p:last-child { margin-bottom: 0; }
+    .bubble h3, .bubble h4 { margin: 10px 0 6px; font-size: 0.98rem; color: #99f6e4; }
+    .bubble ul, .bubble ol { margin: 6px 0 8px 20px; }
+    .bubble li { margin-bottom: 4px; }
+    .bubble code { background: rgba(0, 0, 0, 0.35); padding: 2px 6px; border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.84em; }
+    .bubble pre { background: rgba(5, 12, 18, 0.8); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 12px; overflow-x: auto; margin: 8px 0; }
+    .bubble pre code { background: transparent; padding: 0; font-size: 0.82rem; }
 
-    .bubble p:last-child {
-      margin-bottom: 0;
-    }
+    .msg-meta { font-size: 0.72rem; color: var(--text-muted); display: flex; align-items: center; gap: 8px; padding: 0 4px; }
 
-    .bubble h3, .bubble h4 {
-      margin: 10px 0 6px;
-      font-size: 0.98rem;
-      color: #99f6e4;
-    }
-
-    .bubble ul, .bubble ol {
-      margin: 6px 0 8px 20px;
-    }
-
-    .bubble li {
-      margin-bottom: 4px;
-    }
-
-    .bubble code {
-      background: rgba(0, 0, 0, 0.35);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.84em;
-    }
-
-    .bubble pre {
-      background: rgba(5, 12, 18, 0.8);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 10px;
-      padding: 12px;
-      overflow-x: auto;
-      margin: 8px 0;
-    }
-
-    .bubble pre code {
-      background: transparent;
-      padding: 0;
-      font-size: 0.82rem;
-    }
-
-    .msg-meta {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 0 4px;
-    }
-
-    /* Typing Animation */
-    .typing-dots {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 2px;
-    }
-
-    .typing-dots span {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent-1);
-      animation: bounce 1.25s infinite ease-in-out;
-    }
-
+    .typing-dots { display: inline-flex; align-items: center; gap: 5px; padding: 4px 2px; }
+    .typing-dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-1); animation: bounce 1.25s infinite ease-in-out; }
     .typing-dots span:nth-child(2) { animation-delay: 0.16s; background: var(--accent-2); }
     .typing-dots span:nth-child(3) { animation-delay: 0.32s; background: var(--accent-3); }
 
@@ -720,20 +453,8 @@
       40% { transform: translateY(-6px); opacity: 1; }
     }
 
-    /* Composer */
-    .composer-wrap {
-      padding: 14px 20px 18px;
-      border-top: 1px solid var(--glass-border);
-      background: rgba(7, 17, 25, 0.4);
-    }
-
-    .composer-inner {
-      max-width: 880px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .composer-wrap { padding: 14px 20px 18px; border-top: 1px solid var(--glass-border); background: rgba(7, 17, 25, 0.4); }
+    .composer-inner { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
 
     .image-preview-bar {
       display: none;
@@ -746,36 +467,10 @@
       width: fit-content;
       max-width: 100%;
     }
-
-    .image-preview-bar.visible {
-      display: flex;
-    }
-
-    .image-preview-bar img {
-      width: 48px;
-      height: 48px;
-      border-radius: 8px;
-      object-fit: cover;
-    }
-
-    .preview-info {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      max-width: 220px;
-    }
-
-    .remove-img-btn {
-      background: rgba(251, 113, 133, 0.18);
-      border: 1px solid rgba(251, 113, 133, 0.4);
-      color: #fecdd3;
-      border-radius: 8px;
-      padding: 4px 8px;
-      font-size: 0.75rem;
-      cursor: pointer;
-    }
+    .image-preview-bar.visible { display: flex; }
+    .image-preview-bar img { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; }
+    .preview-info { font-size: 0.8rem; color: var(--text-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px; }
+    .remove-img-btn { background: rgba(251, 113, 133, 0.18); border: 1px solid rgba(251, 113, 133, 0.4); color: #fecdd3; border-radius: 8px; padding: 4px 8px; font-size: 0.75rem; cursor: pointer; }
 
     .composer-box {
       display: flex;
@@ -788,10 +483,7 @@
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .composer-box:focus-within {
-      border-color: var(--accent-1);
-      box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.16);
-    }
+    .composer-box:focus-within { border-color: var(--accent-1); box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.16); }
 
     .icon-btn {
       width: 40px;
@@ -806,11 +498,7 @@
       flex-shrink: 0;
       transition: all 0.2s ease;
     }
-
-    .icon-btn:hover {
-      background: rgba(45, 212, 191, 0.2);
-      border-color: rgba(94, 234, 212, 0.5);
-    }
+    .icon-btn:hover { background: rgba(45, 212, 191, 0.2); border-color: rgba(94, 234, 212, 0.5); }
 
     .chat-textarea {
       flex: 1;
@@ -826,10 +514,7 @@
       padding: 8px 4px;
       outline: none;
     }
-
-    .chat-textarea::placeholder {
-      color: var(--text-muted);
-    }
+    .chat-textarea::placeholder { color: var(--text-muted); }
 
     .send-btn {
       height: 40px;
@@ -849,45 +534,16 @@
       box-shadow: 0 6px 20px rgba(45, 212, 191, 0.28);
     }
 
-    .send-btn:hover:not(:disabled) {
-      transform: translateY(-1px);
-      box-shadow: 0 10px 26px rgba(45, 212, 191, 0.4);
-    }
+    .send-btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 10px 26px rgba(45, 212, 191, 0.4); }
+    .send-btn:disabled { opacity: 0.55; cursor: not-allowed; }
 
-    .send-btn:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-    }
+    .composer-hint { display: flex; justify-content: space-between; font-size: 0.74rem; color: var(--text-muted); padding: 0 4px; gap: 8px; flex-wrap: wrap; }
 
-    .composer-hint {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-      padding: 0 4px;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .backdrop { display: none; position: fixed; inset: 0; background: rgba(3, 7, 18, 0.65); backdrop-filter: blur(4px); z-index: 20; }
+    .backdrop.visible { display: block; }
 
-    .backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(3, 7, 18, 0.65);
-      backdrop-filter: blur(4px);
-      z-index: 20;
-    }
-
-    .backdrop.visible {
-      display: block;
-    }
-
-    /* Responsive */
     @media (max-width: 960px) {
-      .app-shell {
-        padding: 10px;
-      }
-
+      .app-shell { padding: 10px; }
       .sidebar {
         position: fixed;
         top: 10px;
@@ -897,54 +553,20 @@
         background: var(--glass-bg-strong);
         transform: translateX(-115%);
       }
-
-      .sidebar.open {
-        transform: translateX(0);
-      }
-
-      .menu-btn,
-      .close-sidebar-btn {
-        display: inline-flex;
-      }
-
-      .bubble-wrap {
-        max-width: 86%;
-      }
+      .sidebar.open { transform: translateX(0); }
+      .menu-btn, .close-sidebar-btn { display: inline-flex; }
+      .bubble-wrap { max-width: 86%; }
     }
 
     @media (max-width: 640px) {
-      .app-shell {
-        padding: 0;
-      }
-
-      .main-area {
-        border-radius: 0;
-        border: none;
-      }
-
-      .chat-header {
-        padding: 12px 14px;
-      }
-
-      .action-btn span.btn-label {
-        display: none;
-      }
-
-      .welcome-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .chat-messages {
-        padding: 16px 12px;
-      }
-
-      .composer-wrap {
-        padding: 10px 12px 14px;
-      }
-
-      .bubble-wrap {
-        max-width: 90%;
-      }
+      .app-shell { padding: 0; }
+      .main-area { border-radius: 0; border: none; }
+      .chat-header { padding: 12px 14px; }
+      .action-btn span.btn-label { display: none; }
+      .welcome-grid { grid-template-columns: 1fr; }
+      .chat-messages { padding: 16px 12px; }
+      .composer-wrap { padding: 10px 12px 14px; }
+      .bubble-wrap { max-width: 90%; }
     }
   </style>
 </head>
@@ -952,7 +574,6 @@
   <div class="app-shell">
     <div id="backdrop" class="backdrop"></div>
 
-    <!-- Sidebar -->
     <aside id="sidebar" class="sidebar glass" aria-label="TeachMate Settings and Features">
       <div class="brand">
         <div class="brand-left">
@@ -972,25 +593,11 @@
         <button id="closeSidebarBtn" class="close-sidebar-btn" title="Close sidebar" aria-label="Close sidebar">&times;</button>
       </div>
 
-      <!-- OpenRouter Config -->
       <section class="panel-card">
-        <div class="panel-heading">OpenRouter Connection</div>
+        <div class="panel-heading">Assistant Settings</div>
 
         <div class="field-group">
-          <label class="field-label" for="apiKeyInput">OpenRouter API Key</label>
-          <div class="input-wrap">
-            <input id="apiKeyInput" class="text-input" type="password" placeholder="sk-or-v1-..." autocomplete="off" spellcheck="false" />
-            <button id="toggleKeyBtn" class="toggle-key-btn" type="button" title="Show or hide API key" aria-label="Show or hide API key">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                <circle cx="12" cy="12" r="3"></circle>
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="field-group">
-          <label class="field-label" for="modelInput">Model ID</label>
+          <label class="field-label" for="modelInput">OpenRouter Model</label>
           <input id="modelInput" class="text-input" type="text" value="google/gemini-2.0-flash-001" list="modelSuggestions" spellcheck="false" />
           <datalist id="modelSuggestions">
             <option value="google/gemini-2.0-flash-001"></option>
@@ -1012,15 +619,14 @@
 
         <div id="statusPill" class="status-pill" role="status" aria-live="polite">
           <span class="status-dot"></span>
-          <span id="statusText">Enter API key to begin</span>
+          <span id="statusText">Ready to assist</span>
         </div>
 
-        <div class="security-note">
-          <strong>Privacy Note:</strong> Browser-side API keys are suitable only for personal/testing use. Your key is kept only in this browser session and is never hardcoded.
+        <div class="server-badge">
+          <strong>Secure Server Mode:</strong> API authentication is handled automatically on Vercel via environment variables. No API key is exposed in the browser.
         </div>
       </section>
 
-      <!-- Features -->
       <section class="panel-card">
         <div class="panel-heading">Educator Toolkit</div>
         <ul class="feature-list">
@@ -1033,7 +639,6 @@
       </section>
     </aside>
 
-    <!-- Main Chat Area -->
     <main class="main-area glass">
       <header class="chat-header">
         <div class="header-left">
@@ -1070,7 +675,6 @@
         </div>
       </header>
 
-      <!-- Quick Prompts -->
       <div class="quick-prompts-bar" aria-label="Quick educator prompts">
         <button class="prompt-chip" data-prompt="Create a 45-minute lesson plan on renewable energy including warm-up, direct instruction, guided practice, and wrap-up.">Lesson plan</button>
         <button class="prompt-chip" data-prompt="Create a printable student worksheet on fractions with 8 scaffolded problems ranging from foundational to challenge level.">Create worksheet</button>
@@ -1081,13 +685,11 @@
         <button class="prompt-chip" data-prompt="Write 3 measurable SWBAT learning objectives and 3 quick exit ticket prompts for a lesson on the water cycle.">Objectives &amp; exit tickets</button>
       </div>
 
-      <!-- Error Banner -->
       <div id="errorBanner" class="error-banner" role="alert">
         <span id="errorMessage"></span>
         <button id="errorCloseBtn" class="error-close" type="button" aria-label="Dismiss error">&times;</button>
       </div>
 
-      <!-- Messages -->
       <section id="chatMessages" class="chat-messages" aria-live="polite">
         <div class="welcome-card" id="welcomeCard">
           <div class="welcome-icon" aria-hidden="true">&#128218;</div>
@@ -1119,7 +721,6 @@
         </div>
       </section>
 
-      <!-- Composer -->
       <div class="composer-wrap">
         <div class="composer-inner">
           <div id="imagePreviewBar" class="image-preview-bar">
@@ -1151,7 +752,7 @@
 
           <div class="composer-hint">
             <span>Enter to send &bull; Shift+Enter for new line</span>
-            <span>Supports multimodal textbook &amp; worksheet image analysis</span>
+            <span>Supports multimodal textbook &amp; worksheet images (up to 3 MB)</span>
           </div>
         </div>
       </div>
@@ -1160,15 +761,13 @@
 
   <script>
     (() => {
-      const ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
+      const ENDPOINT = "/api/chat";
 
       const el = {
         sidebar: document.getElementById("sidebar"),
         backdrop: document.getElementById("backdrop"),
         menuBtn: document.getElementById("menuBtn"),
         closeSidebarBtn: document.getElementById("closeSidebarBtn"),
-        apiKeyInput: document.getElementById("apiKeyInput"),
-        toggleKeyBtn: document.getElementById("toggleKeyBtn"),
         modelInput: document.getElementById("modelInput"),
         gradeBandSelect: document.getElementById("gradeBandSelect"),
         statusPill: document.getElementById("statusPill"),
@@ -1194,7 +793,6 @@
 
       let conversationHistory = [];
       let pendingImageDataUrl = null;
-      let pendingImageName = "";
       let isGenerating = false;
       let latestAiText = "";
       let isSpeaking = false;
@@ -1266,10 +864,7 @@
 
         for (const line of lines) {
           const trimmed = line.trim();
-          if (!trimmed) {
-            closeLists();
-            continue;
-          }
+          if (!trimmed) { closeLists(); continue; }
           if (/^@@CODEBLOCK_\d+@@$/.test(trimmed)) {
             closeLists();
             html += trimmed;
@@ -1306,9 +901,7 @@
       }
 
       function hideWelcomeIfNeeded() {
-        if (el.welcomeCard) {
-          el.welcomeCard.style.display = "none";
-        }
+        if (el.welcomeCard) el.welcomeCard.style.display = "none";
       }
 
       function appendMessage(role, text, { imageUrl = null, status = "", time = formatTime() } = {}) {
@@ -1352,7 +945,6 @@
         row.appendChild(wrap);
         el.chatMessages.appendChild(row);
         scrollToBottom();
-        return row;
       }
 
       function appendTypingIndicator() {
@@ -1391,7 +983,6 @@
 
       function clearPendingImage() {
         pendingImageDataUrl = null;
-        pendingImageName = "";
         el.imageInput.value = "";
         el.imagePreviewBar.classList.remove("visible");
         el.imagePreviewThumb.src = "";
@@ -1399,9 +990,7 @@
       }
 
       function stopSpeech() {
-        if ("speechSynthesis" in window) {
-          window.speechSynthesis.cancel();
-        }
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
         isSpeaking = false;
         el.ttsBtn.classList.remove("speaking");
         el.ttsBtnLabel.textContent = "Read Aloud";
@@ -1412,10 +1001,7 @@
           showError("Text-to-speech is not supported in this browser.");
           return;
         }
-        if (isSpeaking) {
-          stopSpeech();
-          return;
-        }
+        if (isSpeaking) { stopSpeech(); return; }
         if (!latestAiText.trim()) {
           showError("There is no assistant response to read aloud yet.");
           return;
@@ -1429,8 +1015,6 @@
           .trim();
 
         const utterance = new SpeechSynthesisUtterance(plainText);
-        utterance.rate = 1;
-        utterance.pitch = 1;
         utterance.onend = () => stopSpeech();
         utterance.onerror = () => stopSpeech();
 
@@ -1452,35 +1036,30 @@
       function buildFriendlyError(status, apiMsg, model) {
         const lower = (apiMsg || "").toLowerCase();
         if (status === 401) {
-          return "Authentication failed (401): Please verify your OpenRouter API key.";
+          return "Server authentication failed (401): Check the OPENROUTER_API_KEY value in Vercel Environment Variables.";
         }
         if (status === 402) {
-          return "Insufficient credits (402): Your OpenRouter account requires credits or a free-tier model.";
+          return "Insufficient credits (402): The OpenRouter account needs credits or a free-tier model.";
         }
-        if (status === 404 || lower.includes("model") && (lower.includes("not found") || lower.includes("invalid") || lower.includes("not a valid"))) {
+        if (status === 404 && !lower.includes("model")) {
+          return "Endpoint /api/chat not found (404): Make sure api/chat.js is deployed on Vercel.";
+        }
+        if (status === 404 || (lower.includes("model") && (lower.includes("not found") || lower.includes("invalid") || lower.includes("not a valid")))) {
           return `Invalid model "${model}": OpenRouter could not find or use this model ID. Try "google/gemini-2.0-flash-001".`;
         }
         if (status === 429) {
           return "Rate limit reached (429): Please wait a moment and try again.";
         }
-        return `OpenRouter API error${status ? ` (${status})` : ""}: ${apiMsg || "Unable to complete request."}`;
+        return `API error${status ? ` (${status})` : ""}: ${apiMsg || "Unable to complete request."}`;
       }
 
       async function sendMessage(overrideText = null) {
         if (isGenerating) return;
         hideError();
 
-        const apiKey = el.apiKeyInput.value.trim();
         const model = el.modelInput.value.trim();
         const rawText = overrideText !== null ? overrideText.trim() : el.chatInput.value.trim();
         const imageUrl = pendingImageDataUrl;
-
-        if (!apiKey) {
-          setStatus("error", "Missing API key");
-          showError("Please enter your OpenRouter API key in the sidebar before starting.");
-          el.apiKeyInput.focus();
-          return;
-        }
 
         if (!model) {
           setStatus("error", "Missing model ID");
@@ -1492,18 +1071,14 @@
         if (!rawText && !imageUrl) return;
 
         const displayText = rawText || "Please analyze this uploaded textbook or worksheet image and suggest teaching ideas.";
-
         appendMessage("user", displayText, { imageUrl, status: "Sent" });
 
-        let userMessageContent;
-        if (imageUrl) {
-          userMessageContent = [
-            { type: "text", text: displayText },
-            { type: "image_url", image_url: { url: imageUrl } }
-          ];
-        } else {
-          userMessageContent = displayText;
-        }
+        const userMessageContent = imageUrl
+          ? [
+              { type: "text", text: displayText },
+              { type: "image_url", image_url: { url: imageUrl } }
+            ]
+          : displayText;
 
         conversationHistory.push({ role: "user", content: userMessageContent });
 
@@ -1515,24 +1090,16 @@
 
         isGenerating = true;
         el.sendBtn.disabled = true;
-        setStatus("loading", "Contacting OpenRouter...");
+        setStatus("loading", "Contacting assistant...");
         appendTypingIndicator();
 
         try {
-          const headers = {
-            "Authorization": `Bearer ${apiKey}`,
-            "Content-Type": "application/json",
-            "X-Title": "TeachMate"
-          };
-          if (window.location.href.startsWith("http")) {
-            headers["HTTP-Referer"] = window.location.href;
-          }
-
           const response = await fetch(ENDPOINT, {
             method: "POST",
-            headers,
+            headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
               model,
+              appTitle: "TeachMate",
               messages: [
                 { role: "system", content: getSystemPrompt() },
                 ...conversationHistory
@@ -1562,7 +1129,7 @@
           conversationHistory.pop();
           const friendly = err && typeof err === "object" && "status" in err
             ? buildFriendlyError(err.status, err.message, model)
-            : `Network or API error: ${err?.message || "Could not reach OpenRouter."}`;
+            : `Network or API error: ${err?.message || "Could not reach /api/chat."}`;
           showError(friendly);
           setStatus("error", "Connection error");
         } finally {
@@ -1581,19 +1148,7 @@
         el.chatMessages.innerHTML = "";
         el.chatMessages.appendChild(el.welcomeCard);
         el.welcomeCard.style.display = "block";
-        updateConnectionBadge();
-      }
-
-      function updateConnectionBadge() {
-        const hasKey = el.apiKeyInput.value.trim().length > 0;
-        const hasModel = el.modelInput.value.trim().length > 0;
-        if (!hasKey) {
-          setStatus("", "Enter API key to begin");
-        } else if (!hasModel) {
-          setStatus("error", "Enter a model ID");
-        } else {
-          setStatus("ready", "Ready to assist");
-        }
+        setStatus("", "Ready to assist");
       }
 
       function toggleSidebar(open) {
@@ -1601,17 +1156,9 @@
         el.backdrop.classList.toggle("visible", open);
       }
 
-      // Event Listeners
       el.menuBtn.addEventListener("click", () => toggleSidebar(true));
       el.closeSidebarBtn.addEventListener("click", () => toggleSidebar(false));
       el.backdrop.addEventListener("click", () => toggleSidebar(false));
-
-      el.toggleKeyBtn.addEventListener("click", () => {
-        el.apiKeyInput.type = el.apiKeyInput.type === "password" ? "text" : "password";
-      });
-
-      el.apiKeyInput.addEventListener("input", updateConnectionBadge);
-      el.modelInput.addEventListener("input", updateConnectionBadge);
 
       el.gradeBandSelect.addEventListener("change", () => {
         const shortBand = el.gradeBandSelect.value.split(" (")[0];
@@ -1627,15 +1174,14 @@
           showError("Please select a valid image file (PNG, JPG, WebP, or GIF).");
           return;
         }
-        if (file.size > 10 * 1024 * 1024) {
-          showError("Image is too large. Please upload an image under 10 MB.");
+        if (file.size > 3 * 1024 * 1024) {
+          showError("Image is too large. Please upload an image under 3 MB.");
           return;
         }
         hideError();
         const reader = new FileReader();
         reader.onload = () => {
           pendingImageDataUrl = reader.result;
-          pendingImageName = file.name;
           el.imagePreviewThumb.src = pendingImageDataUrl;
           el.imagePreviewName.textContent = file.name;
           el.imagePreviewBar.classList.add("visible");
@@ -1668,8 +1214,6 @@
           if (prompt) sendMessage(prompt);
         });
       });
-
-      updateConnectionBadge();
     })();
   </script>
 </body>
